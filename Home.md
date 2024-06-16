@@ -1,0 +1,3 @@
+**Welcome to the Ultimate Space Exploration Mod Wiki**
+
+This mod isn't your average everyday space mod, rather it is a thrilling adventure through the cosmos. When you think of a space mod what do you think of? The Moon? Mars? Venus? Yeah, that's cool and all, but how about interdimensional lasers that can wipe a planet off the cosmic map created from the very materials that make up the core of a dying star? Yeah, that's more like it — Hallowed are the Ori.
